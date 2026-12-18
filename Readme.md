@@ -1,3 +1,9 @@
+# Express.js — Suhassuresha's fork
+
+This repository is a fork of the [Express.js project](https://github.com/expressjs/express). The documentation below is retained from upstream so the framework's install, usage, and contribution guidance stays available. For upstream issues, releases, and project information, visit the official repository.
+
+---
+
 [![Express Logo](https://i.cloudup.com/zfY6lL7eFa-3000x3000.png)](http://expressjs.com/)
 
   Fast, unopinionated, minimalist web framework for [Node.js](http://nodejs.org).
